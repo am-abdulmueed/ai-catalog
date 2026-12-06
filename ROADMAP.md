@@ -130,9 +130,9 @@ This roadmap outlines the planned improvements and future direction for the AI-C
 
 Have an idea for improving AI-Catalog? We'd love to hear from you!
 
-- [Submit Feature Request](https://github.com/mehmetkahya0/AI-Catalog/issues/new?template=feature_request.md)
-- [Join Discussions](https://github.com/mehmetkahya0/AI-Catalog/discussions)
-- [Contribute Code](https://github.com/mehmetkahya0/AI-Catalog/blob/main/CONTRIBUTING.md)
+- [Submit Feature Request](https://github.com/am-abdulmueed/AI-Catalog/issues/new?template=feature_request.md)
+- [Join Discussions](https://github.com/am-abdulmueed/AI-Catalog/discussions)
+- [Contribute Code](https://github.com/am-abdulmueed/AI-Catalog/blob/main/CONTRIBUTING.md)
 
 ---
 

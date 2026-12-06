@@ -1,58 +1,99 @@
-# 🤖 Huge AI Catalog V3.0 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+<div align="center">
 
-> **A comprehensive, curated collection of 500+ AI tools, platforms, and resources across 40+ categories**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=230&section=header&text=Huge%20AI%20Catalog&fontSize=62&fontColor=ffffff&fontAlignY=38&desc=500%2B%20AI%20tools%20%C2%B7%2040%2B%20categories%20%C2%B7%20one%20curated%20list&descSize=18&descAlignY=60&animation=fadeIn" alt="Huge AI Catalog banner" width="100%"/>
 
-🌐 **Browse the catalog online: [mehmetkahya0.github.io/AI-Catalog](https://mehmetkahya0.github.io/AI-Catalog/)** (searchable, filterable)
+<a href="https://github.com/am-abdulmueed/AI-Catalog">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1100&color=8B5CF6&center=true&vCenter=true&width=640&lines=Discover+the+best+AI+tools+in+one+place;Creative+%C2%B7+Developer+%C2%B7+Business+%C2%B7+Education;Searchable+%C2%B7+Filterable+%C2%B7+Always+growing" alt="Typing animation" />
+</a>
 
-*Your one-stop destination for discovering the best AI tools across all domains - from creative AI to developer tools, from chatbots to specialized applications.*
+<br/>
 
-*It's one of the first AI-list repo on Github! The first commit was on Jun 30, 2023!*
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+![Version](https://img.shields.io/badge/version-3.0-8B5CF6?style=for-the-badge)
+![Tools](https://img.shields.io/badge/tools-500%2B-06B6D4?style=for-the-badge)
+![Categories](https://img.shields.io/badge/categories-40%2B-F43F5E?style=for-the-badge)
+[![License](https://img.shields.io/badge/License-GPLv3-22C55E?style=for-the-badge)](#-license)
 
-*Note: I list the AIs I see while browsing the internet myself, so it can take a while to update the list!*
+[![Stars](https://img.shields.io/github/stars/am-abdulmueed/AI-Catalog?style=flat-square&logo=github&color=FACC15&labelColor=0F172A)](https://github.com/am-abdulmueed/AI-Catalog/stargazers)
+[![Forks](https://img.shields.io/github/forks/am-abdulmueed/AI-Catalog?style=flat-square&logo=github&color=38BDF8&labelColor=0F172A)](https://github.com/am-abdulmueed/AI-Catalog/network/members)
+[![Issues](https://img.shields.io/github/issues/am-abdulmueed/AI-Catalog?style=flat-square&color=F97316&labelColor=0F172A)](https://github.com/am-abdulmueed/AI-Catalog/issues)
+[![Last commit](https://img.shields.io/github/last-commit/am-abdulmueed/AI-Catalog?style=flat-square&color=A78BFA&labelColor=0F172A)](https://github.com/am-abdulmueed/AI-Catalog/commits)
+[![Hits](https://hits.dwyl.com/am-abdulmueed/AI-Catalog.svg?style=flat-square)](http://hits.dwyl.com/am-abdulmueed/AI-Catalog)
 
-[![GitHub Repo](https://img.shields.io/static/v1?label=mehmetkahya0&message=AI-Catalog&color=blue&logo=github)](https://github.com/mehmetkahya0/AI-Catalog "Go to GitHub repo")
-[![GitHub stars](https://img.shields.io/github/stars/mehmetkahya0/AI-Catalog?style=social)](https://github.com/mehmetkahya0/AI-Catalog)
-[![GitHub forks](https://img.shields.io/github/forks/mehmetkahya0/AI-Catalog?style=social)](https://github.com/mehmetkahya0/AI-Catalog)
-[![GitHub issues](https://img.shields.io/github/issues/mehmetkahya0/AI-Catalog)](https://github.com/mehmetkahya0/AI-Catalog/issues)
-[![GitHub last commit](https://img.shields.io/github/last-commit/mehmetkahya0/AI-Catalog)](https://github.com/mehmetkahya0/AI-Catalog/commits)
-[![License](https://img.shields.io/badge/License-GNU_GPL-blue.svg)](#license)
-[![HitCount](https://hits.dwyl.com/mehmetkahya0/AI-Catalog.svg?style=flat-square)](http://hits.dwyl.com/mehmetkahya0/AI-Catalog)
+<br/>
 
+### 🌐 [**Browse the catalog online →**](https://am-abdulmueed.github.io/AI-Catalog/)
+<sub>Searchable · Filterable · Always up to date</sub>
 
+<br/>
+
+[**🚀 Getting Started**](#-getting-started) &nbsp;•&nbsp;
+[**🖥️ Website**](#-the-website) &nbsp;•&nbsp;
+[**🎨 Creative AI**](#-creative-ai) &nbsp;•&nbsp;
+[**💻 Developer Tools**](#code-assistant) &nbsp;•&nbsp;
+[**🤝 Contribute**](#-contributing) &nbsp;•&nbsp;
+[**📞 Contact**](#-support--contact)
+
+</div>
+
+<br/>
+
+> [!TIP]
+> **Your one-stop destination for discovering the best AI tools** — from creative AI to developer tools, from chatbots to specialized applications.
+
+> [!NOTE]
+> I list the AI tools I come across while browsing the internet myself, so updates can take a little while.
+
+<br/>
 
 ---
 
 ## 🌟 Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=mehmetkahya0/AI-Catalog&type=Date)](https://star-history.com/#mehmetkahya0/AI-Catalog&Date)
+<div align="center">
+
+[![Star History Chart](https://api.star-history.com/svg?repos=am-abdulmueed/AI-Catalog&type=Date)](https://star-history.com/#am-abdulmueed/AI-Catalog&Date)
+
+</div>
 
 ---
 
 ## 📞 Support & Contact
 
-- 💬 **GitHub Discussions** - For questions and community chat
-- 🐛 **Issues** - For bug reports and feature requests  
-- 📧 **Email** - [Send e-mail!](mailto:mehmetkahyakas5@gmail.com)
-- 🐦 **Social Media** - [@mehmetkahya0](https://github.com/mehmetkahya0)
-- **Linkedin** - [Mehmet Kahya](https://www.linkedin.com/in/mehmet-kahya/)
-
-
----
-
 <div align="center">
-  <strong>⭐ If you find this catalog helpful, please consider giving it a star! ⭐</strong>
-  <br><br>
-  <i>Last updated: December 6, 2026 | Next goal: 500 stars 🎯</i>
-  <br><br>
-  <i>🤖 Thanks to Claude Sonnet 4 for write .sh files! </i>
+
+| | Channel | Use it for |
+|:-:|:--|:--|
+| 💬 | **GitHub Discussions** | Questions and community chat |
+| 🐛 | **[Issues](https://github.com/am-abdulmueed/AI-Catalog/issues)** | Bug reports and feature requests |
+| 📧 | **[Email](mailto:am.abdulmueed3@gmail.com)** | Direct contact |
+| 🐙 | **[@am-abdulmueed](https://github.com/am-abdulmueed)** | Follow on GitHub |
+| 💼 | **[Abdul Mueed](https://www.linkedin.com/in/am-abdulmueed/)** | Connect on LinkedIn |
+
 </div>
 
 ---
 
+<div align="center">
+
+**⭐ If you find this catalog helpful, please consider giving it a star! ⭐**
+
+<sub>Last updated: December 6, 2026 &nbsp;|&nbsp; Next goal: 500 stars 🎯</sub>
+
+<sub>🤖 Thanks to Claude Sonnet 4 for writing the .sh files!</sub>
+
+<br/>
+
+Made with 💜 by [**Abdul Mueed**](https://github.com/am-abdulmueed)
+
+</div>
+
+---
 
 ## 📋 Table of Contents
 
 - [🚀 Getting Started](#-getting-started)
+- [🖥️ The Website](#-the-website)
 - [🎨 Creative AI](#-creative-ai)
   - [Text to Image](#text-to-image-ais)
   - [Video Generator](#video-generator)
@@ -107,11 +148,10 @@
 Welcome to the most comprehensive AI tools catalog! This repository contains **500+ carefully curated AI tools** across **40+ categories**. Each tool is tested and verified to ensure quality and relevance.
 
 ### 📊 Quick Stats
-- **Total Tools**: 500+
-- **Categories**: 40+
-- **Last Updated**: December 6, 2026
-- **Contributors**: Open for PRs!
-- **Next Goal**: ⭐️ 500 stars
+
+| 🛠️ Total Tools | 🗂️ Categories | 🕒 Last Updated | 🤝 Contributors | 🎯 Next Goal |
+|:-:|:-:|:-:|:-:|:-:|
+| **500+** | **40+** | **Dec 6, 2026** | **Open for PRs!** | **⭐ 500 stars** |
 
 ### 🏷️ Legend
 - 🆓 **Free** - Completely free to use
@@ -124,6 +164,46 @@ Welcome to the most comprehensive AI tools catalog! This repository contains **5
 We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING.md) before submitting a PR.
 
 ---
+
+## 🖥️ The Website
+
+Everything in this list is also browsable as a fast, modern single-page app with a glass UI, page-wide themes and offline support: **[am-abdulmueed.github.io/AI-Catalog](https://am-abdulmueed.github.io/AI-Catalog/)**. It reads this README directly in the browser, so the site updates the moment a tool is merged here.
+
+### 🎨 Theme picker — 11 themes
+
+Open the palette icon in the top bar and pick a look. Your choice is remembered in `localStorage`, so it stays after a reload.
+
+| Theme | Vibe |
+|:--|:--|
+| **System** | Follows your OS light/dark setting |
+| **Light** / **Dark** | Classic |
+| **Midnight** | Deep indigo |
+| **Ocean** | Teal |
+| **Sunset** | Warm orange |
+| **Forest** | Green |
+| **Rose** | Pink |
+| **Mono** | Neutral |
+| **Paper** | Warm light |
+| **Mint** | Cool light |
+
+### 🧭 Browsing
+
+- **Instant search** — press `Ctrl`/`⌘` + `K` for the command palette, or `/` to jump straight to the filter.
+- **Filters & sorting** — narrow by category, pricing (free / freemium / paid) and new arrivals; sort A–Z or by the curated order.
+- **Saved tools** — bookmark any tool; saved items stay in your browser.
+- **Fresh rail & bento** — recently added tools and the biggest categories, all driven by this README.
+
+### 🔎 Tool detail view
+
+Click any card to open a detail panel with the description, pricing, category and related tools — plus **Open site**, **Save** and **Copy link**. Every tool has a shareable deep link (`#t=<tool>`), and the panel closes with `Esc`, the backdrop, or the browser back button.
+
+### 📱 Installable & offline (PWA)
+
+The site ships a web app manifest and a service worker, so you can **install it to your home screen or desktop** and keep browsing **offline**. Tool data is fetched network-first (always fresh when you are online) with a cached fallback.
+
+### ♿ Accessibility & SEO
+
+Keyboard-first navigation with a skip link, focus-trapped dialogs, reduced-motion support and descriptive labels, plus Open Graph / Twitter cards and JSON-LD structured data for search engines.
 
 ---
 
@@ -1076,14 +1156,14 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 
 ---
 
-##  Contributing
+## 🤝 Contributing
 
 We welcome contributions from the community! Here's how you can help:
 
 ### 🚀 Quick Ways to Contribute
-- **Add new tools** - Found an amazing AI tool? [Submit it here](https://github.com/mehmetkahya0/AI-Catalog/issues/new?template=tool_submission.md)
-- **Report issues** - Broken links or incorrect info? [Report it](https://github.com/mehmetkahya0/AI-Catalog/issues/new?template=bug_report.md)
-- **Suggest improvements** - Ideas for better organization? [Share them](https://github.com/mehmetkahya0/AI-Catalog/issues/new?template=feature_request.md)
+- **Add new tools** - Found an amazing AI tool? [Submit it here](https://github.com/am-abdulmueed/AI-Catalog/issues/new?template=tool_submission.md)
+- **Report issues** - Broken links or incorrect info? [Report it](https://github.com/am-abdulmueed/AI-Catalog/issues/new?template=bug_report.md)
+- **Suggest improvements** - Ideas for better organization? [Share them](https://github.com/am-abdulmueed/AI-Catalog/issues/new?template=feature_request.md)
 
 ### 📋 Contribution Guidelines
 - Read our [Contributing Guidelines](CONTRIBUTING.md)
@@ -1099,6 +1179,6 @@ Thanks to all our amazing contributors who help make this catalog better every d
 
 ## 📄 License
 
-Released under [GNU General Public License v3.0](LICENSE) by [@mehmetkahya0](https://github.com/mehmetkahya0).
+Released under [GNU General Public License v3.0](LICENSE) by [@am-abdulmueed](https://github.com/am-abdulmueed).
 
 ---
